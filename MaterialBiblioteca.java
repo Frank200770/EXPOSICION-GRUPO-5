@@ -1,0 +1,82 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
+package proyectopoogrupo5;
+
+/**
+ *
+ * @author panda
+ */
+public abstract class MaterialBiblioteca {
+    private String codigo;
+    private String titulo;
+    private String autor;
+    private String tipo;
+    private int anioPublicacion;
+    private boolean disponible;
+
+    public MaterialBiblioteca() {
+    }
+
+    public MaterialBiblioteca(String codigo, String titulo, String autor, String tipo, int anioPublicacion, boolean disponible) {
+        this.codigo = codigo;
+        this.titulo = titulo;
+        this.autor = autor;
+        this.tipo = tipo;
+        this.anioPublicacion = anioPublicacion;
+        this.disponible = disponible;
+    }
+    
+    public String getCodigo() {
+        return codigo;
+    }
+
+    public void setCodigo(String codigo) {
+        this.codigo = codigo;
+    }
+
+    public String getTitulo() {
+        return titulo;
+    }
+
+    public void setTitulo(String titulo) {
+        this.titulo = titulo;
+    }
+
+    public String getAutor() {
+        return autor;
+    }
+
+    public void setAutor(String autor) {
+        this.autor = autor;
+    }
+
+    public String getTipo() {
+        return tipo;
+    }
+
+    public void setTipo(String tipo) {
+        this.tipo = tipo;
+    }
+    
+
+    public int getAnioPublicacion() {
+        return anioPublicacion;
+    }
+
+    public void setAnioPublicacion(int anioPublicacion) {
+        this.anioPublicacion = anioPublicacion;
+    }
+
+    public boolean isDisponible() {
+        return disponible;
+    }
+
+    public void setDisponible(boolean disponible) {
+        this.disponible = disponible;
+    }
+    
+    public abstract double calcularMulta(int diasRetraso);
+    public abstract void mostrarInformacion();
+}
